@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="CGV·롯데시네마·메가박스 3대 영화관의 현재 상영작을 한 화면에서 비교해 보세요." />
+  <title>오늘의 상영작 — CGV · 롯데시네마 · 메가박스</title>
+  <link rel="preconnect" href="https://img.megabox.co.kr" />
+  <link rel="preconnect" href="https://cf.lottecinema.co.kr" />
+  <link rel="stylesheet" href="./assets/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">🎬</span>
+        <h1 class="brand-title">오늘의 상영작</h1>
+        <p class="brand-sub">CGV · 롯데시네마 · 메가박스 통합 보기</p>
+      </div>
+      <div class="meta">
+        <span id="updatedAt" class="updated-at">데이터 불러오는 중…</span>
+      </div>
+    </div>
+  </header>
+
+  <section class="controls" aria-label="필터 및 정렬">
+    <div class="container controls-inner">
+      <div class="chip-group" role="tablist" aria-label="영화관 필터">
+        <button class="chip is-active" data-source="all" type="button">전체</button>
+        <button class="chip" data-source="cgv" type="button">CGV</button>
+        <button class="chip" data-source="lotte" type="button">롯데시네마</button>
+        <button class="chip" data-source="megabox" type="button">메가박스</button>
+      </div>
+
+      <div class="tools">
+        <label class="search">
+          <span class="sr-only">영화 제목 검색</span>
+          <input
+            id="searchInput"
+            type="search"
+            placeholder="제목으로 검색…"
+            autocomplete="off"
+          />
+        </label>
+        <label class="select">
+          <span class="sr-only">정렬</span>
+          <select id="sortSelect">
+            <option value="rate">예매율 높은 순</option>
+            <option value="rank">순위 낮은 순</option>
+            <option value="newest">개봉일 최신순</option>
+            <option value="title">제목 가나다순</option>
+          </select>
+        </label>
+      </div>
+    </div>
+  </section>
+
+  <main class="container">
+    <div id="statusBar" class="status-bar" hidden></div>
+    <div id="grid" class="grid" aria-live="polite"></div>
+    <p id="empty" class="empty" hidden>표시할 영화가 없습니다.</p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>
+        본 페이지는 각 영화관(CGV · 롯데시네마 · 메가박스)의 공개 페이지에서
+        수집한 정보를 기반으로 합니다. 데이터는 매일 자정(KST)에 자동 갱신됩니다.
+      </p>
+      <p class="muted">
+        포스터·예매율·개봉일의 저작권은 각 영화관 및 배급사에 있습니다.
+      </p>
+    </div>
+  </footer>
+
+  <script src="./assets/app.js" defer></script>
+</body>
+</html>

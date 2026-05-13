@@ -1,0 +1,960 @@
+{
+  "generated_at": "2026-05-13T14:29:38+09:00",
+  "data": {
+    "cgv": [],
+    "lotte": [
+      {
+        "source": "lotte",
+        "title": "마이클",
+        "poster": "https://cf.lottecinema.co.kr//Media/MovieFile/MovieImg/202605/23654_103_1.jpg",
+        "booking_rate": 40.57,
+        "release_date": "2026-05-13",
+        "rating": "12세이상관람가",
+        "rank": 1,
+        "detail_url": "https://www.lottecinema.co.kr/NLCHS/Movie/MovieDetailView?movie=23654"
+      },
+      {
+        "source": "lotte",
+        "title": "악마는 프라다를 입는다 2",
+        "poster": "https://cf.lottecinema.co.kr//Media/MovieFile/MovieImg/202604/24136_103_1.jpg",
+        "booking_rate": 8.26,
+        "release_date": "2026-04-29",
+        "rating": "12세이상관람가",
+        "rank": 2,
+        "detail_url": "https://www.lottecinema.co.kr/NLCHS/Movie/MovieDetailView?movie=24136"
+      },
+      {
+        "source": "lotte",
+        "title": "살목지",
+        "poster": "https://cf.lottecinema.co.kr//Media/MovieFile/MovieImg/202604/24050_103_1.jpg",
+        "booking_rate": 6.78,
+        "release_date": "2026-04-08",
+        "rating": "15세이상관람가",
+        "rank": 3,
+        "detail_url": "https://www.lottecinema.co.kr/NLCHS/Movie/MovieDetailView?movie=24050"
+      },
+      {
+        "source": "lotte",
+        "title": "프로젝트 헤일메리",
+        "poster": "https://cf.lottecinema.co.kr//Media/MovieFile/MovieImg/202603/24013_103_1.jpg",
+        "booking_rate": 2.82,
+        "release_date": "2026-03-18",
+        "rating": "12세이상관람가",
+        "rank": 5,
+        "detail_url": "https://www.lottecinema.co.kr/NLCHS/Movie/MovieDetailView?movie=24013"
+      },
+      {
+        "source": "lotte",
+        "title": "슈퍼 마리오 갤럭시",
+        "poster": "https://cf.lottecinema.co.kr//Media/MovieFile/MovieImg/202604/23865_103_1.jpg",
+        "booking_rate": 2.63,
+        "release_date": "2026-04-29",
+        "rating": "전체관람가",
+        "rank": 6,
+        "detail_url": "https://www.lottecinema.co.kr/NLCHS/Movie/MovieDetailView?movie=23865"
+      },
+      {
+        "source": "lotte",
+        "title": "이프 온리",
+        "poster": "https://cf.lottecinema.co.kr//Media/MovieFile/MovieImg/202402/20792_103_1.jpg",
+        "booking_rate": 1.89,
+        "release_date": "2026-05-13",
+        "rating": "12세이상관람가",
+        "rank": 7,
+        "detail_url": "https://www.lottecinema.co.kr/NLCHS/Movie/MovieDetailView?movie=20792"
+      },
+      {
+        "source": "lotte",
+        "title": "왕과 사는 남자",
+        "poster": "https://cf.lottecinema.co.kr//Media/MovieFile/MovieImg/202602/23816_103_1.jpg",
+        "booking_rate": 1.09,
+        "release_date": "2026-02-04",
+        "rating": "12세이상관람가",
+        "rank": 8,
+        "detail_url": "https://www.lottecinema.co.kr/NLCHS/Movie/MovieDetailView?movie=23816"
+      },
+      {
+        "source": "lotte",
+        "title": "탑건: 매버릭",
+        "poster": "https://cf.lottecinema.co.kr//Media/MovieFile/MovieImg/202006/14702_103_1.jpg",
+        "booking_rate": 1.02,
+        "release_date": "2022-06-22",
+        "rating": "12세이상관람가",
+        "rank": 9,
+        "detail_url": "https://www.lottecinema.co.kr/NLCHS/Movie/MovieDetailView?movie=14702"
+      },
+      {
+        "source": "lotte",
+        "title": "란 12.3",
+        "poster": "https://cf.lottecinema.co.kr//Media/MovieFile/MovieImg/202604/24191_103_1.jpg",
+        "booking_rate": 0.59,
+        "release_date": "2026-04-22",
+        "rating": "12세이상관람가",
+        "rank": 10,
+        "detail_url": "https://www.lottecinema.co.kr/NLCHS/Movie/MovieDetailView?movie=24191"
+      },
+      {
+        "source": "lotte",
+        "title": "탑건",
+        "poster": "https://cf.lottecinema.co.kr//Media/MovieFile/MovieImg/201808/13049_103_1.jpg",
+        "booking_rate": 0.54,
+        "release_date": "2018-08-29",
+        "rating": "15세이상관람가",
+        "rank": 11,
+        "detail_url": "https://www.lottecinema.co.kr/NLCHS/Movie/MovieDetailView?movie=13049"
+      },
+      {
+        "source": "lotte",
+        "title": "짱구",
+        "poster": "https://cf.lottecinema.co.kr//Media/MovieFile/MovieImg/202604/24172_103_1.jpg",
+        "booking_rate": 0.38,
+        "release_date": "2026-04-22",
+        "rating": "15세이상관람가",
+        "rank": 12,
+        "detail_url": "https://www.lottecinema.co.kr/NLCHS/Movie/MovieDetailView?movie=24172"
+      },
+      {
+        "source": "lotte",
+        "title": "르세라핌 브이알 콘서트 : 인비테이션",
+        "poster": "https://cf.lottecinema.co.kr//Media/MovieFile/MovieImg/202604/24157_103_1.jpg",
+        "booking_rate": 0.32,
+        "release_date": "2026-04-15",
+        "rating": "전체관람가",
+        "rank": 13,
+        "detail_url": "https://www.lottecinema.co.kr/NLCHS/Movie/MovieDetailView?movie=24157"
+      },
+      {
+        "source": "lotte",
+        "title": "파티마가 사랑한 계절",
+        "poster": "https://cf.lottecinema.co.kr//Media/MovieFile/MovieImg/202605/24257_103_1.jpg",
+        "booking_rate": 0.32,
+        "release_date": "2026-05-13",
+        "rating": "15세이상관람가",
+        "rank": 14,
+        "detail_url": "https://www.lottecinema.co.kr/NLCHS/Movie/MovieDetailView?movie=24257"
+      },
+      {
+        "source": "lotte",
+        "title": "SEVENTEEN 2026 JAPAN FANMEETING 'YAKUSOKU' LIVEVIEWING",
+        "poster": "https://cf.lottecinema.co.kr//Media/MovieFile/MovieImg/202605/24266_103_1.jpg",
+        "booking_rate": 0.32,
+        "release_date": "2026-05-13",
+        "rating": "전체관람가",
+        "rank": 15,
+        "detail_url": "https://www.lottecinema.co.kr/NLCHS/Movie/MovieDetailView?movie=24266"
+      },
+      {
+        "source": "lotte",
+        "title": "내 이름은",
+        "poster": "https://cf.lottecinema.co.kr//Media/MovieFile/MovieImg/202604/24120_103_1.jpg",
+        "booking_rate": 0.17,
+        "release_date": "2026-04-15",
+        "rating": "15세이상관람가",
+        "rank": 16,
+        "detail_url": "https://www.lottecinema.co.kr/NLCHS/Movie/MovieDetailView?movie=24120"
+      },
+      {
+        "source": "lotte",
+        "title": "모가디슈",
+        "poster": "https://cf.lottecinema.co.kr//Media/MovieFile/MovieImg/202107/17616_103_1.jpg",
+        "booking_rate": 0.15,
+        "release_date": "2021-07-28",
+        "rating": "15세이상관람가",
+        "rank": 17,
+        "detail_url": "https://www.lottecinema.co.kr/NLCHS/Movie/MovieDetailView?movie=17616"
+      },
+      {
+        "source": "lotte",
+        "title": "파일럿",
+        "poster": "https://cf.lottecinema.co.kr//Media/MovieFile/MovieImg/202407/21258_103_1.jpg",
+        "booking_rate": 0.15,
+        "release_date": "2024-07-31",
+        "rating": "12세이상관람가",
+        "rank": 18,
+        "detail_url": "https://www.lottecinema.co.kr/NLCHS/Movie/MovieDetailView?movie=21258"
+      },
+      {
+        "source": "lotte",
+        "title": "마녀배달부 키키",
+        "poster": "https://cf.lottecinema.co.kr//Media/MovieFile/MovieImg/201906/14407_103_1.jpg",
+        "booking_rate": 0.1,
+        "release_date": "2026-04-15",
+        "rating": "전체관람가",
+        "rank": 19,
+        "detail_url": "https://www.lottecinema.co.kr/NLCHS/Movie/MovieDetailView?movie=14407"
+      },
+      {
+        "source": "lotte",
+        "title": "모탈 컴뱃 2",
+        "poster": "https://cf.lottecinema.co.kr//Media/MovieFile/MovieImg/202605/24236_103_1.jpg",
+        "booking_rate": 0.06,
+        "release_date": "2026-05-06",
+        "rating": "청소년관람불가",
+        "rank": 20,
+        "detail_url": "https://www.lottecinema.co.kr/NLCHS/Movie/MovieDetailView?movie=24236"
+      },
+      {
+        "source": "lotte",
+        "title": "비발디와 나",
+        "poster": "https://cf.lottecinema.co.kr//Media/MovieFile/MovieImg/202604/24093_103_1.jpg",
+        "booking_rate": 0.03,
+        "release_date": "2026-04-29",
+        "rating": "12세이상관람가",
+        "rank": 21,
+        "detail_url": "https://www.lottecinema.co.kr/NLCHS/Movie/MovieDetailView?movie=24093"
+      },
+      {
+        "source": "lotte",
+        "title": "훈련사",
+        "poster": "https://cf.lottecinema.co.kr//Media/MovieFile/MovieImg/202605/24215_103_1.jpg",
+        "booking_rate": 0.03,
+        "release_date": "2026-05-13",
+        "rating": "12세이상관람가",
+        "rank": 22,
+        "detail_url": "https://www.lottecinema.co.kr/NLCHS/Movie/MovieDetailView?movie=24215"
+      },
+      {
+        "source": "lotte",
+        "title": "그녀가 돌아온 날",
+        "poster": "https://cf.lottecinema.co.kr//Media/MovieFile/MovieImg/202605/24247_103_1.jpg",
+        "booking_rate": 0.02,
+        "release_date": "2026-05-06",
+        "rating": "15세이상관람가",
+        "rank": 23,
+        "detail_url": "https://www.lottecinema.co.kr/NLCHS/Movie/MovieDetailView?movie=24247"
+      },
+      {
+        "source": "lotte",
+        "title": "극장판 반짝반짝 달님이: 싱어롱 파티",
+        "poster": "https://cf.lottecinema.co.kr//Media/MovieFile/MovieImg/202605/24190_103_1.jpg",
+        "booking_rate": 0.01,
+        "release_date": "2026-05-01",
+        "rating": "전체관람가",
+        "rank": 24,
+        "detail_url": "https://www.lottecinema.co.kr/NLCHS/Movie/MovieDetailView?movie=24190"
+      },
+      {
+        "source": "lotte",
+        "title": "두 검사",
+        "poster": "https://cf.lottecinema.co.kr//Media/MovieFile/MovieImg/202604/24166_103_1.jpg",
+        "booking_rate": 0.01,
+        "release_date": "2026-04-01",
+        "rating": "15세이상관람가",
+        "rank": 25,
+        "detail_url": "https://www.lottecinema.co.kr/NLCHS/Movie/MovieDetailView?movie=24166"
+      },
+      {
+        "source": "lotte",
+        "title": "힌드의 목소리",
+        "poster": "https://cf.lottecinema.co.kr//Media/MovieFile/MovieImg/202604/24001_103_1.jpg",
+        "booking_rate": 0.01,
+        "release_date": "2026-04-15",
+        "rating": "15세이상관람가",
+        "rank": 26,
+        "detail_url": "https://www.lottecinema.co.kr/NLCHS/Movie/MovieDetailView?movie=24001"
+      },
+      {
+        "source": "lotte",
+        "title": "초속 5센티미터",
+        "poster": "https://cf.lottecinema.co.kr//Media/MovieFile/MovieImg/202602/23825_103_1.jpg",
+        "booking_rate": 0.01,
+        "release_date": "2026-02-25",
+        "rating": "12세이상관람가",
+        "rank": 27,
+        "detail_url": "https://www.lottecinema.co.kr/NLCHS/Movie/MovieDetailView?movie=23825"
+      },
+      {
+        "source": "lotte",
+        "title": "달걀 원정대",
+        "poster": "https://cf.lottecinema.co.kr//Media/MovieFile/MovieImg/202604/24274_103_1.jpg",
+        "booking_rate": 0.0,
+        "release_date": "2026-04-29",
+        "rating": "12세이상관람가",
+        "rank": 28,
+        "detail_url": "https://www.lottecinema.co.kr/NLCHS/Movie/MovieDetailView?movie=24274"
+      },
+      {
+        "source": "lotte",
+        "title": "류이치 사카모토: 도쿄 멜로디",
+        "poster": "https://cf.lottecinema.co.kr//Media/MovieFile/MovieImg/202604/24189_103_1.jpg",
+        "booking_rate": 0.0,
+        "release_date": "2026-04-15",
+        "rating": "전체관람가",
+        "rank": 29,
+        "detail_url": "https://www.lottecinema.co.kr/NLCHS/Movie/MovieDetailView?movie=24189"
+      },
+      {
+        "source": "lotte",
+        "title": "리 크로닌의 미이라",
+        "poster": "https://cf.lottecinema.co.kr//Media/MovieFile/MovieImg/202604/24174_103_1.jpg",
+        "booking_rate": 0.0,
+        "release_date": "2026-04-22",
+        "rating": "청소년관람불가",
+        "rank": 30,
+        "detail_url": "https://www.lottecinema.co.kr/NLCHS/Movie/MovieDetailView?movie=24174"
+      },
+      {
+        "source": "lotte",
+        "title": "마지막 야구 경기",
+        "poster": "https://cf.lottecinema.co.kr//Media/MovieFile/MovieImg/202604/24224_103_1.jpg",
+        "booking_rate": 0.0,
+        "release_date": "2026-04-22",
+        "rating": "15세이상관람가",
+        "rank": 31,
+        "detail_url": "https://www.lottecinema.co.kr/NLCHS/Movie/MovieDetailView?movie=24224"
+      },
+      {
+        "source": "lotte",
+        "title": "사랑의 하츄핑 특별판",
+        "poster": "https://cf.lottecinema.co.kr//Media/MovieFile/MovieImg/202605/24256_103_1.jpg",
+        "booking_rate": 0.0,
+        "release_date": "2026-05-01",
+        "rating": "전체관람가",
+        "rank": 32,
+        "detail_url": "https://www.lottecinema.co.kr/NLCHS/Movie/MovieDetailView?movie=24256"
+      },
+      {
+        "source": "lotte",
+        "title": "새벽의 Tango",
+        "poster": "https://cf.lottecinema.co.kr//Media/MovieFile/MovieImg/202604/24126_103_1.jpg",
+        "booking_rate": 0.0,
+        "release_date": "2026-04-22",
+        "rating": "15세이상관람가",
+        "rank": 33,
+        "detail_url": "https://www.lottecinema.co.kr/NLCHS/Movie/MovieDetailView?movie=24126"
+      },
+      {
+        "source": "lotte",
+        "title": "술타나의 꿈",
+        "poster": "https://cf.lottecinema.co.kr//Media/MovieFile/MovieImg/202604/24091_103_1.jpg",
+        "booking_rate": 0.0,
+        "release_date": "2026-04-01",
+        "rating": "12세이상관람가",
+        "rank": 34,
+        "detail_url": "https://www.lottecinema.co.kr/NLCHS/Movie/MovieDetailView?movie=24091"
+      },
+      {
+        "source": "lotte",
+        "title": "침묵의 친구",
+        "poster": "https://cf.lottecinema.co.kr//Media/MovieFile/MovieImg/202604/24099_103_1.jpg",
+        "booking_rate": 0.0,
+        "release_date": "2026-04-15",
+        "rating": "15세이상관람가",
+        "rank": 35,
+        "detail_url": "https://www.lottecinema.co.kr/NLCHS/Movie/MovieDetailView?movie=24099"
+      },
+      {
+        "source": "lotte",
+        "title": "휴민트",
+        "poster": "https://cf.lottecinema.co.kr//Media/MovieFile/MovieImg/202602/23823_103_1.jpg",
+        "booking_rate": 0.0,
+        "release_date": "2026-02-11",
+        "rating": "15세이상관람가",
+        "rank": 36,
+        "detail_url": "https://www.lottecinema.co.kr/NLCHS/Movie/MovieDetailView?movie=23823"
+      },
+      {
+        "source": "lotte",
+        "title": "스크림 7",
+        "poster": "https://cf.lottecinema.co.kr//Media/MovieFile/MovieImg/202604/24133_103_1.jpg",
+        "booking_rate": 0.0,
+        "release_date": "2026-04-01",
+        "rating": "청소년관람불가",
+        "rank": 37,
+        "detail_url": "https://www.lottecinema.co.kr/NLCHS/Movie/MovieDetailView?movie=24133"
+      },
+      {
+        "source": "lotte",
+        "title": "인생은 아름다워",
+        "poster": "https://cf.lottecinema.co.kr//Media/MovieFile/MovieImg/202012/16508_103_1.jpg",
+        "booking_rate": 0.0,
+        "release_date": "2022-09-28",
+        "rating": "12세이상관람가",
+        "rank": 38,
+        "detail_url": "https://www.lottecinema.co.kr/NLCHS/Movie/MovieDetailView?movie=16508"
+      }
+    ],
+    "megabox": [
+      {
+        "source": "megabox",
+        "title": "마이클",
+        "poster": "https://img.megabox.co.kr/SharedImg/2026/04/09/2OH9L3EAWGsTBLKggzixwyXwuHT8mdrV.jpg",
+        "booking_rate": 43.0,
+        "release_date": "2026-05-13",
+        "rating": "12세이상관람가",
+        "rank": 1,
+        "detail_url": "https://www.megabox.co.kr/movie-detail?rpmmovieNo=25095100"
+      },
+      {
+        "source": "megabox",
+        "title": "군체",
+        "poster": "https://img.megabox.co.kr/SharedImg/2026/04/29/OgDJPeLrrAGpEkpBR8h7YzluuqID0OUb.jpg",
+        "booking_rate": 12.2,
+        "release_date": "2026-05-21",
+        "rating": "15세이상관람가",
+        "rank": 2,
+        "detail_url": "https://www.megabox.co.kr/movie-detail?rpmmovieNo=26017500"
+      },
+      {
+        "source": "megabox",
+        "title": "악마는 프라다를 입는다 2",
+        "poster": "https://img.megabox.co.kr/SharedImg/2026/04/29/c7mvRZ4v7ycVD2hHupc7gLpR1hl5pwEN.jpg",
+        "booking_rate": 8.3,
+        "release_date": "2026-04-29",
+        "rating": "12세이상관람가",
+        "rank": 3,
+        "detail_url": "https://www.megabox.co.kr/movie-detail?rpmmovieNo=26022300"
+      },
+      {
+        "source": "megabox",
+        "title": "리마인더스 오브 힘",
+        "poster": "https://img.megabox.co.kr/SharedImg/2026/04/22/6gHJPXARID3rcYkJvCKfly7SkuiqTslt.jpg",
+        "booking_rate": 4.7,
+        "release_date": "2026-05-27",
+        "rating": "12세이상관람가",
+        "rank": 4,
+        "detail_url": "https://www.megabox.co.kr/movie-detail?rpmmovieNo=26025700"
+      },
+      {
+        "source": "megabox",
+        "title": "피어스",
+        "poster": "https://img.megabox.co.kr/SharedImg/2026/04/29/bscnVqlX5m9h7tucKfQnMLCi9ECZUXJL.jpg",
+        "booking_rate": 4.5,
+        "release_date": "2026-05-13",
+        "rating": "12세이상관람가",
+        "rank": 5,
+        "detail_url": "https://www.megabox.co.kr/movie-detail?rpmmovieNo=26023000"
+      },
+      {
+        "source": "megabox",
+        "title": "와일드 씽",
+        "poster": "https://img.megabox.co.kr/SharedImg/2026/05/11/U7WNpcCwWn1M89xIico6cAUoEUCJuPsw.jpg",
+        "booking_rate": 4.4,
+        "release_date": "2026-06-03",
+        "rating": "12세이상관람가",
+        "rank": 6,
+        "detail_url": "https://www.megabox.co.kr/movie-detail?rpmmovieNo=26023700"
+      },
+      {
+        "source": "megabox",
+        "title": "슈퍼 마리오 갤럭시",
+        "poster": "https://img.megabox.co.kr/SharedImg/2026/03/26/ZYNrYfmeXYfoEQsycZ0qsznq2mOPPO1q.jpg",
+        "booking_rate": 2.9,
+        "release_date": "2026-04-29",
+        "rating": "전체관람가",
+        "rank": 7,
+        "detail_url": "https://www.megabox.co.kr/movie-detail?rpmmovieNo=25094500"
+      },
+      {
+        "source": "megabox",
+        "title": "살목지",
+        "poster": "https://img.megabox.co.kr/SharedImg/2026/04/02/YXo8ougumTWQ6x9oEGJkHqoFpdrvXV6I.jpg",
+        "booking_rate": 2.8,
+        "release_date": "2026-04-08",
+        "rating": "15세이상관람가",
+        "rank": 8,
+        "detail_url": "https://www.megabox.co.kr/movie-detail?rpmmovieNo=26014900"
+      },
+      {
+        "source": "megabox",
+        "title": "탑건: 매버릭",
+        "poster": "https://img.megabox.co.kr/SharedImg/2026/05/07/irZmstBXPXxRLDf4XwNpAxxe2xS8sQyb.jpg",
+        "booking_rate": 2.7,
+        "release_date": "2026-05-13",
+        "rating": "12세이상관람가",
+        "rank": 9,
+        "detail_url": "https://www.megabox.co.kr/movie-detail?rpmmovieNo=22018400"
+      },
+      {
+        "source": "megabox",
+        "title": "프로젝트 헤일메리",
+        "poster": "https://img.megabox.co.kr/SharedImg/2026/04/01/kK1sBdBdb6A5nvVQPkROk1Perq17aHp4.jpg",
+        "booking_rate": 2.3,
+        "release_date": "2026-03-18",
+        "rating": "12세이상관람가",
+        "rank": 10,
+        "detail_url": "https://www.megabox.co.kr/movie-detail?rpmmovieNo=26013700"
+      },
+      {
+        "source": "megabox",
+        "title": "신극장판 은혼: 요시와라 대염상",
+        "poster": "https://img.megabox.co.kr/SharedImg/2026/04/17/jgTmWKKcq4s5PpUL0PeHbrUeaaS1Hcva.jpg",
+        "booking_rate": 2.2,
+        "release_date": "2026-05-20",
+        "rating": "15세이상관람가",
+        "rank": 11,
+        "detail_url": "https://www.megabox.co.kr/movie-detail?rpmmovieNo=26020900"
+      },
+      {
+        "source": "megabox",
+        "title": "탑건",
+        "poster": "https://img.megabox.co.kr/SharedImg/2026/04/29/qChStsca8GCSurxjrhFcFf8EVyyxknTx.jpg",
+        "booking_rate": 1.6,
+        "release_date": "2026-05-13",
+        "rating": "15세이상관람가",
+        "rank": 12,
+        "detail_url": "https://www.megabox.co.kr/movie-detail?rpmmovieNo=01409000"
+      },
+      {
+        "source": "megabox",
+        "title": "이프 온리",
+        "poster": "https://img.megabox.co.kr/SharedImg/2026/05/11/dkhuC6wRcrlXmyYYyreZkV17egioVqwY.jpg",
+        "booking_rate": 1.3,
+        "release_date": "2026-05-13",
+        "rating": "12세이상관람가",
+        "rank": 13,
+        "detail_url": "https://www.megabox.co.kr/movie-detail?rpmmovieNo=00121600"
+      },
+      {
+        "source": "megabox",
+        "title": "극장판 내 마음의 위험한 녀석",
+        "poster": "https://img.megabox.co.kr/SharedImg/2026/04/17/wFGhi9CotCHN0kYB3N1vDUWVSt4taSgK.jpg",
+        "booking_rate": 1.3,
+        "release_date": "2026-05-21",
+        "rating": "12세이상관람가",
+        "rank": 14,
+        "detail_url": "https://www.megabox.co.kr/movie-detail?rpmmovieNo=26024300"
+      },
+      {
+        "source": "megabox",
+        "title": "너의 췌장을 먹고 싶어",
+        "poster": "https://img.megabox.co.kr/SharedImg/2020/04/20/BW8CqC5pWG6C10Mq2IvAbVYOHEGUqPj6.jpg",
+        "booking_rate": 1.2,
+        "release_date": "2026-05-15",
+        "rating": "12세이상관람가",
+        "rank": 15,
+        "detail_url": "https://www.megabox.co.kr/movie-detail?rpmmovieNo=01454000"
+      },
+      {
+        "source": "megabox",
+        "title": "늑대아이",
+        "poster": "https://img.megabox.co.kr/SharedImg/asis/system/mop/poster/2013/5D/327950-248A-4A26-9882-233CEC98E77C.large.jpg",
+        "booking_rate": 0.8,
+        "release_date": "2026-05-15",
+        "rating": "전체관람가",
+        "rank": 16,
+        "detail_url": "https://www.megabox.co.kr/movie-detail?rpmmovieNo=00416900"
+      },
+      {
+        "source": "megabox",
+        "title": "왕과 사는 남자",
+        "poster": "https://img.megabox.co.kr/SharedImg/2026/04/01/pKk2vKhztYxrRY4RFoJugIZB65AkTFkE.jpg",
+        "booking_rate": 0.7,
+        "release_date": "2026-02-04",
+        "rating": "12세이상관람가",
+        "rank": 17,
+        "detail_url": "https://www.megabox.co.kr/movie-detail?rpmmovieNo=25104500"
+      },
+      {
+        "source": "megabox",
+        "title": "쇼타씨의 마지막 출장",
+        "poster": "https://img.megabox.co.kr/SharedImg/2026/04/23/6BDO52M8WNqXt0ywl86UuwZFSfWEXjil.jpg",
+        "booking_rate": 0.4,
+        "release_date": "2026-05-27",
+        "rating": "12세이상관람가",
+        "rank": 18,
+        "detail_url": "https://www.megabox.co.kr/movie-detail?rpmmovieNo=26025800"
+      },
+      {
+        "source": "megabox",
+        "title": "내 이름은",
+        "poster": "https://img.megabox.co.kr/SharedImg/2026/05/04/fHMK9pBPpoi72jIeerNM2NJ5R87OaUpT.jpg",
+        "booking_rate": 0.3,
+        "release_date": "2026-04-15",
+        "rating": "15세이상관람가",
+        "rank": 19,
+        "detail_url": "https://www.megabox.co.kr/movie-detail?rpmmovieNo=26017700"
+      },
+      {
+        "source": "megabox",
+        "title": "마녀배달부 키키",
+        "poster": "https://img.megabox.co.kr/SharedImg/2026/04/15/Y2BJVAyjaAnLfRk3VZFKroy4e7GAsadj.jpg",
+        "booking_rate": 0.3,
+        "release_date": "2026-04-15",
+        "rating": "전체관람가",
+        "rank": 20,
+        "detail_url": "https://www.megabox.co.kr/movie-detail?rpmmovieNo=01577700"
+      },
+      {
+        "source": "megabox",
+        "title": "란 12.3",
+        "poster": "https://img.megabox.co.kr/SharedImg/2026/04/23/eZOAjvAurjEyR080XYM9XYdUmLzJMin4.jpg",
+        "booking_rate": 0.3,
+        "release_date": "2026-04-22",
+        "rating": "12세이상관람가",
+        "rank": 21,
+        "detail_url": "https://www.megabox.co.kr/movie-detail?rpmmovieNo=26020300"
+      },
+      {
+        "source": "megabox",
+        "title": "짱구",
+        "poster": "https://img.megabox.co.kr/SharedImg/2026/04/23/GDb9ynfc8wRTUbdPcZ77HPbGTejLcyJ2.jpg",
+        "booking_rate": 0.2,
+        "release_date": "2026-04-22",
+        "rating": "15세이상관람가",
+        "rank": 23,
+        "detail_url": "https://www.megabox.co.kr/movie-detail?rpmmovieNo=26019600"
+      },
+      {
+        "source": "megabox",
+        "title": "[2026 시네도슨트] 루브르, 가장 거대한 박물관의 깊은 곳",
+        "poster": "https://img.megabox.co.kr/SharedImg/2026/05/08/uuf3PraLXK80pZsHhJsVhcIqOq7jOwpi.jpg",
+        "booking_rate": 0.2,
+        "release_date": "2026-05-18",
+        "rating": "전체관람가",
+        "rank": 25,
+        "detail_url": "https://www.megabox.co.kr/movie-detail?rpmmovieNo=26028300"
+      },
+      {
+        "source": "megabox",
+        "title": "르누아르",
+        "poster": "https://img.megabox.co.kr/SharedImg/2026/04/07/CkjgDULxSE89cCSvsnwB6KoIuwRAIa4u.jpg",
+        "booking_rate": 0.1,
+        "release_date": "2026-04-22",
+        "rating": "12세이상관람가",
+        "rank": 26,
+        "detail_url": "https://www.megabox.co.kr/movie-detail?rpmmovieNo=26020800"
+      },
+      {
+        "source": "megabox",
+        "title": "[오페라] 마술피리 @The Met",
+        "poster": "https://img.megabox.co.kr/SharedImg/2026/05/07/Rw1VAHH93OJCf2UubAzXTcV6cMPzsmiC.jpg",
+        "booking_rate": 0.1,
+        "release_date": "2026-05-14",
+        "rating": "전체관람가",
+        "rank": 27,
+        "detail_url": "https://www.megabox.co.kr/movie-detail?rpmmovieNo=26028200"
+      },
+      {
+        "source": "megabox",
+        "title": "비발디와 나",
+        "poster": "https://img.megabox.co.kr/SharedImg/2026/03/24/EfqJTAazD0wk3TT7Iq5rJwDVFbXnDaWi.jpg",
+        "booking_rate": 0.1,
+        "release_date": "2026-04-29",
+        "rating": "12세이상관람가",
+        "rank": 28,
+        "detail_url": "https://www.megabox.co.kr/movie-detail?rpmmovieNo=26016900"
+      },
+      {
+        "source": "megabox",
+        "title": "극장판 총집편 걸즈 밴드 크라이 있잖아, 미래.",
+        "poster": "https://img.megabox.co.kr/SharedImg/2026/04/07/rMg6IPk6pj7qYXspD3KdouORhwKXUaTY.jpg",
+        "booking_rate": 0.1,
+        "release_date": "2026-04-16",
+        "rating": "12세이상관람가",
+        "rank": 29,
+        "detail_url": "https://www.megabox.co.kr/movie-detail?rpmmovieNo=26020500"
+      },
+      {
+        "source": "megabox",
+        "title": "[RBO] 신데렐라",
+        "poster": "https://img.megabox.co.kr/SharedImg/2026/05/06/E0m3EKvBboaIIxt0DOyjSSDZG0yKtrBa.jpg",
+        "booking_rate": 0.1,
+        "release_date": "2026-05-13",
+        "rating": "전체관람가",
+        "rank": 30,
+        "detail_url": "https://www.megabox.co.kr/movie-detail?rpmmovieNo=26028100"
+      },
+      {
+        "source": "megabox",
+        "title": "모탈 컴뱃 2",
+        "poster": "https://img.megabox.co.kr/SharedImg/2026/04/09/nyG6LfonxgGSwm7ngDKxi3Qrq0hjVXse.jpg",
+        "booking_rate": 0.0,
+        "release_date": "2026-05-06",
+        "rating": "청소년관람불가",
+        "rank": 31,
+        "detail_url": "https://www.megabox.co.kr/movie-detail?rpmmovieNo=26023200"
+      },
+      {
+        "source": "megabox",
+        "title": "파티마가 사랑한 계절",
+        "poster": "https://img.megabox.co.kr/SharedImg/2026/04/24/F3KZkafkWeJG2xLbP1IE6JDL5oMjqh6E.jpg",
+        "booking_rate": 0.0,
+        "release_date": "2026-05-13",
+        "rating": "15세이상관람가",
+        "rank": 32,
+        "detail_url": "https://www.megabox.co.kr/movie-detail?rpmmovieNo=26024500"
+      },
+      {
+        "source": "megabox",
+        "title": "리 크로닌의 미이라",
+        "poster": "https://img.megabox.co.kr/SharedImg/2026/04/03/zWHeE4OxvujClFLpBhFJwMuaqMuSxy9S.jpg",
+        "booking_rate": 0.0,
+        "release_date": "2026-04-22",
+        "rating": "청소년관람불가",
+        "rank": 33,
+        "detail_url": "https://www.megabox.co.kr/movie-detail?rpmmovieNo=26019800"
+      },
+      {
+        "source": "megabox",
+        "title": "미야자키 하야오의 그대들은 어떻게 살 것인가",
+        "poster": "https://img.megabox.co.kr/SharedImg/2026/03/13/3X2oUwHVETVfi6FDQo9JXOhHLBCzZjld.jpg",
+        "booking_rate": 0.0,
+        "release_date": "2026-04-15",
+        "rating": "12세이상관람가",
+        "rank": 34,
+        "detail_url": "https://www.megabox.co.kr/movie-detail?rpmmovieNo=26018100"
+      },
+      {
+        "source": "megabox",
+        "title": "킬 빌: 더 홀 블러디 어페어",
+        "poster": "https://img.megabox.co.kr/SharedImg/2026/04/02/Lwe8hxAx6YsgzXhomMhqxduXLEtHv4ED.jpg",
+        "booking_rate": 0.0,
+        "release_date": "2026-04-01",
+        "rating": "청소년관람불가",
+        "rank": 35,
+        "detail_url": "https://www.megabox.co.kr/movie-detail?rpmmovieNo=26016000"
+      },
+      {
+        "source": "megabox",
+        "title": "원 배틀 애프터 어나더",
+        "poster": "https://img.megabox.co.kr/SharedImg/2025/09/02/R33T0Ge5B0mf7snaCOz2JIfBpmPGke2c.jpg",
+        "booking_rate": 0.0,
+        "release_date": "2025-10-01",
+        "rating": "15세이상관람가",
+        "rank": 36,
+        "detail_url": "https://www.megabox.co.kr/movie-detail?rpmmovieNo=25074200"
+      },
+      {
+        "source": "megabox",
+        "title": "패왕별희 디 오리지널",
+        "poster": "https://img.megabox.co.kr/SharedImg/2024/03/20/tUnvSS6SSta7pqQYrcufMOHw00pviUtX.jpg",
+        "booking_rate": 0.0,
+        "release_date": "2024-03-27",
+        "rating": "15세이상관람가",
+        "rank": 37,
+        "detail_url": "https://www.megabox.co.kr/movie-detail?rpmmovieNo=20004800"
+      },
+      {
+        "source": "megabox",
+        "title": "5월18일생",
+        "poster": "https://img.megabox.co.kr/SharedImg/2026/04/23/u1z5SAzjNDkIfB28LkZFaObgi8bzMuks.jpg",
+        "booking_rate": 0.0,
+        "release_date": "2026-05-14",
+        "rating": "15세이상관람가",
+        "rank": 38,
+        "detail_url": "https://www.megabox.co.kr/movie-detail?rpmmovieNo=26023400"
+      },
+      {
+        "source": "megabox",
+        "title": "사랑의 하츄핑 특별판",
+        "poster": "https://img.megabox.co.kr/SharedImg/2026/04/20/Knf8WxHFpgG36MI4s8SLg3sZRfgphj5f.jpg",
+        "booking_rate": 0.0,
+        "release_date": "2026-05-01",
+        "rating": "전체관람가",
+        "rank": 39,
+        "detail_url": "https://www.megabox.co.kr/movie-detail?rpmmovieNo=26025400"
+      },
+      {
+        "source": "megabox",
+        "title": "극장판 체인소 맨: 레제편",
+        "poster": "https://img.megabox.co.kr/SharedImg/2025/10/24/fIJpT1BgMnoaQaAYbXF8Z9bKxjmWMZWQ.jpg",
+        "booking_rate": 0.0,
+        "release_date": "2025-09-24",
+        "rating": "15세이상관람가",
+        "rank": 40,
+        "detail_url": "https://www.megabox.co.kr/movie-detail?rpmmovieNo=25065200"
+      },
+      {
+        "source": "megabox",
+        "title": "햄넷",
+        "poster": "https://img.megabox.co.kr/SharedImg/2026/02/05/nf3o3nmGhALS6Jc0K3WsvoSe3kFeVsdz.jpg",
+        "booking_rate": 0.0,
+        "release_date": "2026-02-25",
+        "rating": "12세이상관람가",
+        "rank": 41,
+        "detail_url": "https://www.megabox.co.kr/movie-detail?rpmmovieNo=26006400"
+      },
+      {
+        "source": "megabox",
+        "title": "훈련사",
+        "poster": "https://img.megabox.co.kr/SharedImg/2026/04/28/VicIDMLPlgPe4Ef2SELwTMnG2wQjsb2g.jpg",
+        "booking_rate": 0.0,
+        "release_date": "2026-05-13",
+        "rating": "12세이상관람가",
+        "rank": 42,
+        "detail_url": "https://www.megabox.co.kr/movie-detail?rpmmovieNo=26022500"
+      },
+      {
+        "source": "megabox",
+        "title": "네가 마지막으로 남긴 노래",
+        "poster": "https://img.megabox.co.kr/SharedImg/2026/04/02/oZyuSVbkEHPSva98kxzrTrgDA8pQ37NI.jpg",
+        "booking_rate": 0.0,
+        "release_date": "2026-04-01",
+        "rating": "12세이상관람가",
+        "rank": 43,
+        "detail_url": "https://www.megabox.co.kr/movie-detail?rpmmovieNo=26014300"
+      },
+      {
+        "source": "megabox",
+        "title": "로빈슨 크루소",
+        "poster": "https://img.megabox.co.kr/SharedImg/2026/04/13/RJye4KTwDhpD5qImPP5Wuq8iWQSeC6vv.jpg",
+        "booking_rate": 0.0,
+        "release_date": "2026-05-14",
+        "rating": "전체관람가",
+        "rank": 44,
+        "detail_url": "https://www.megabox.co.kr/movie-detail?rpmmovieNo=26023900"
+      },
+      {
+        "source": "megabox",
+        "title": "관념의 남자 김철수",
+        "poster": "https://img.megabox.co.kr/SharedImg/2026/04/09/wdPcEGp4FQbrIkFVtv4gMTEtsDFrgZqj.jpg",
+        "booking_rate": 0.0,
+        "release_date": "2026-04-22",
+        "rating": "12세이상관람가",
+        "rank": 45,
+        "detail_url": "https://www.megabox.co.kr/movie-detail?rpmmovieNo=26020400"
+      },
+      {
+        "source": "megabox",
+        "title": "씨너스: 죄인들",
+        "poster": "https://img.megabox.co.kr/SharedImg/2025/05/15/iMRew8fI1jf5PgYWAUggUpQNPsHPKvus.jpg",
+        "booking_rate": 0.0,
+        "release_date": "2025-05-28",
+        "rating": "청소년관람불가",
+        "rank": 46,
+        "detail_url": "https://www.megabox.co.kr/movie-detail?rpmmovieNo=25025500"
+      },
+      {
+        "source": "megabox",
+        "title": "사토상과 사토상",
+        "poster": "https://img.megabox.co.kr/SharedImg/2026/04/22/UJQvfZav7z6e2mDjzNuHXRTkXatw9pIw.jpg",
+        "booking_rate": 0.0,
+        "release_date": "2026-04-29",
+        "rating": "12세이상관람가",
+        "rank": 47,
+        "detail_url": "https://www.megabox.co.kr/movie-detail?rpmmovieNo=26024600"
+      },
+      {
+        "source": "megabox",
+        "title": "피카소. 파리에서의 반란",
+        "poster": "https://img.megabox.co.kr/SharedImg/2026/04/13/RksYLgv2nOy3l5rITLJSqf5MnpEDHNhk.jpg",
+        "booking_rate": 0.0,
+        "release_date": "2026-04-29",
+        "rating": "15세이상관람가",
+        "rank": 48,
+        "detail_url": "https://www.megabox.co.kr/movie-detail?rpmmovieNo=26023600"
+      },
+      {
+        "source": "megabox",
+        "title": "남과 여",
+        "poster": "https://img.megabox.co.kr/SharedImg/2026/02/19/Y3F0Zp9BNhkRdbsbMYarqzMxvq1VPP5k.jpg",
+        "booking_rate": 0.0,
+        "release_date": "2026-02-25",
+        "rating": "15세이상관람가",
+        "rank": 49,
+        "detail_url": "https://www.megabox.co.kr/movie-detail?rpmmovieNo=26015000"
+      },
+      {
+        "source": "megabox",
+        "title": "오피셜히게단디즘 라이브 앳 스타디움 2025",
+        "poster": "https://img.megabox.co.kr/SharedImg/2026/03/16/qmZwbxKZhJnxj9jcPSAOWbNd5nUC1sYB.jpg",
+        "booking_rate": 0.0,
+        "release_date": "2026-04-02",
+        "rating": "전체관람가",
+        "rank": 50,
+        "detail_url": "https://www.megabox.co.kr/movie-detail?rpmmovieNo=26017800"
+      },
+      {
+        "source": "megabox",
+        "title": "보테로",
+        "poster": "https://img.megabox.co.kr/SharedImg/2020/09/18/SnbBjuV8W07u0pynmzWjv35fLasqFBOi.jpg",
+        "booking_rate": 0.0,
+        "release_date": "2020-09-24",
+        "rating": "전체관람가",
+        "rank": 51,
+        "detail_url": "https://www.megabox.co.kr/movie-detail?rpmmovieNo=20047100"
+      },
+      {
+        "source": "megabox",
+        "title": "침묵의 친구",
+        "poster": "https://img.megabox.co.kr/SharedImg/2026/03/19/3Dpj5PZx3wgC9tuA31zL0bSnTmdxhZzK.jpg",
+        "booking_rate": 0.0,
+        "release_date": "2026-04-15",
+        "rating": "15세이상관람가",
+        "rank": 52,
+        "detail_url": "https://www.megabox.co.kr/movie-detail?rpmmovieNo=26016500"
+      },
+      {
+        "source": "megabox",
+        "title": "뮤지컬 장수탕 선녀님",
+        "poster": "https://img.megabox.co.kr/SharedImg/2026/03/11/6fevjAVq3Hu2iE10kHDWjfRE26RA1aKh.jpg",
+        "booking_rate": 0.0,
+        "release_date": "2026-03-26",
+        "rating": "전체관람가",
+        "rank": 53,
+        "detail_url": "https://www.megabox.co.kr/movie-detail?rpmmovieNo=26015800"
+      },
+      {
+        "source": "megabox",
+        "title": "우리에게는 아직 내일이 있다",
+        "poster": "https://img.megabox.co.kr/SharedImg/2026/03/05/KskjorA7G26LsIIxp1acABPjnbVJam7S.jpg",
+        "booking_rate": 0.0,
+        "release_date": "2026-03-04",
+        "rating": "12세이상관람가",
+        "rank": 54,
+        "detail_url": "https://www.megabox.co.kr/movie-detail?rpmmovieNo=26013900"
+      },
+      {
+        "source": "megabox",
+        "title": "석류의 빛깔",
+        "poster": "https://img.megabox.co.kr/SharedImg/2025/11/21/4NUhDLhdTKezXDs0rGeFmkmJpmyW6Xrm.jpg",
+        "booking_rate": 0.0,
+        "release_date": "2025-11-26",
+        "rating": "12세이상관람가",
+        "rank": 55,
+        "detail_url": "https://www.megabox.co.kr/movie-detail?rpmmovieNo=25098000"
+      },
+      {
+        "source": "megabox",
+        "title": "1980 사북",
+        "poster": "https://img.megabox.co.kr/SharedImg/2025/11/05/DBqVNtXMlObe0f1hr2UQoWSsKH5iRCC0.jpg",
+        "booking_rate": 0.0,
+        "release_date": "2025-10-29",
+        "rating": "12세이상관람가",
+        "rank": 999,
+        "detail_url": "https://www.megabox.co.kr/movie-detail?rpmmovieNo=25085400"
+      },
+      {
+        "source": "megabox",
+        "title": "호퍼스",
+        "poster": "https://img.megabox.co.kr/SharedImg/2026/03/09/YWbrUrIUvvPrRpOD8zW51zfOszNMUWzG.jpg",
+        "booking_rate": 0.0,
+        "release_date": "2026-03-04",
+        "rating": "전체관람가",
+        "rank": 999,
+        "detail_url": "https://www.megabox.co.kr/movie-detail?rpmmovieNo=26005200"
+      },
+      {
+        "source": "megabox",
+        "title": "진격의 거인 완결편 더 라스트 어택",
+        "poster": "https://img.megabox.co.kr/SharedImg/2026/02/20/R7fpNGDQTA32Ad5untTlg4IQOnyhrWO8.jpg",
+        "booking_rate": 0.0,
+        "release_date": "2026-03-13",
+        "rating": "15세이상관람가",
+        "rank": 999,
+        "detail_url": "https://www.megabox.co.kr/movie-detail?rpmmovieNo=25008000"
+      },
+      {
+        "source": "megabox",
+        "title": "그녀가 돌아온 날",
+        "poster": "https://img.megabox.co.kr/SharedImg/2026/04/15/mOzJZ1I3sTi1YsSp0EZeNCDnyNSHGX8H.jpg",
+        "booking_rate": 0.0,
+        "release_date": "2026-05-06",
+        "rating": "15세이상관람가",
+        "rank": 999,
+        "detail_url": "https://www.megabox.co.kr/movie-detail?rpmmovieNo=26024000"
+      },
+      {
+        "source": "megabox",
+        "title": "꽃잎",
+        "poster": "https://img.megabox.co.kr/SharedImg/2026/04/20/1ylN4jKk23O9NzGdULTm76SzsycNDvYv.jpg",
+        "booking_rate": 0.0,
+        "release_date": "2026-05-14",
+        "rating": "청소년관람불가",
+        "rank": 999,
+        "detail_url": "https://www.megabox.co.kr/movie-detail?rpmmovieNo=26024900"
+      }
+    ]
+  }
+}
